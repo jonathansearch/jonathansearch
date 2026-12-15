@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-jonathansearch-black)](https://github.com/jonathansearch)
 [![Site](https://img.shields.io/badge/Site-ratiss--labs-teal)](https://jonathansearch.github.io/ratiss-labs-site/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4092--5313-a6ce39)](https://orcid.org/0009-0000-4092-5313)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](https://github.com/jonathansearch/RATISS-PHOTON/blob/main/LICENSE)
+[![License RATISS-PHOTON](https://img.shields.io/badge/RATISS--PHOTON-MIT-yellow)](https://github.com/jonathansearch/RATISS-PHOTON/blob/main/LICENSE)
 
 <img src="https://raw.githubusercontent.com/jonathansearch/RATISS-ETALONS/main/assets/banner.jpg" width="100%" alt="RATISS Labs"/>
 
@@ -19,9 +19,11 @@
 
 ---
 
+**Sommaire :** [Profil](#-profil) · [Services Web & Python](#-services-web--python) · [Outils IA & Agents](#-outils-ia--agents) · [Recherche RATISS Labs](#-recherche-ratiss-labs) · [Contact](#-contact--liens)
+
 ## 👋 Profil
 
-Je suis **Jonathan Evina** (18 ans, Yaoundé, Cameroun), développeur et fondateur de **RATISS Labs**, un laboratoire indépendant consacré à l'ingénierie logicielle, aux systèmes d'agents IA et à la recherche scientifique ouverte, reproductible et cryptographiquement scellée (MIT, SHA-256).
+Je suis **Jonathan Evina** (18 ans, Yaoundé, Cameroun), développeur et fondateur de **RATISS Labs**, une initiative indépendante consacrée à l'ingénierie logicielle, aux outils IA et à la recherche documentée et reproductible. Les licences et le statut des résultats sont précisés dans chaque dépôt.
 
 ---
 
@@ -43,23 +45,23 @@ Architecture d'agents autonomes, vérification et orchestration multi-modèles :
 
 | Projet | Description |
 |---|---|
-| [**ratiss-aeon-agent**](https://github.com/jonathansearch/ratiss-aeon-agent) | Stack complète d'agent autonome (TypeScript / Python, Docker, déploiement cloud) |
-| [**RATISS-CORTEX**](https://github.com/jonathansearch/RATISS-CORTEX) | Bibliothèque Python et moteur d'API avec vérification et orchestration intelligente |
-| [**DISCORD-RATISS**](https://github.com/jonathansearch/DISCORD-RATISS) | Agent d'automatisation et de diffusion multi-canaux sécurisé |
+| [**RATISS-X**](https://github.com/jonathansearch/RATISS-X) | Recherche sur les chemins d’activation et l’inférence de modèles de langage sur CPU |
+| [**RATISS-CORTEX**](https://github.com/jonathansearch/RATISS-CORTEX) | Bibliothèque Python pour les décisions, la mémoire et les attestations vérifiables |
+| [**ratiss-scientist-agent**](https://github.com/jonathansearch/ratiss-scientist-agent) | Outil expérimental d’organisation et de documentation de travaux de recherche |
 
 ---
 
 ## 🔬 Recherche RATISS Labs
 
-Travaux ouverts et reproductibles en calcul quantique, physique numérique et topologie appliquée (*critères pré-enregistrés, contrôles obligatoires, sceaux SHA-256*) :
+Travaux exploratoires en calcul quantique, physique numérique et topologie appliquée. Les méthodes, contrôles et limites sont à examiner dépôt par dépôt :
 
 | Projet | Domaine & Résultats clés |
 |---|---|
-| [**RATISS-QPU-AMBIENT**](https://github.com/jonathansearch/RATISS-QPU-AMBIENT) | Processeur quantique à température ambiante (centres NV du diamant), simulateur validé à 98,4 % vs IBM Marrakesh & plans publics |
-| [**RATISS-QVM**](https://github.com/jonathansearch/RATISS-QVM) | Ordinateur quantique virtuel à 300 qubits calibré hors échantillon sur backends IBM |
+| [**RATISS-QPU-AMBIENT**](https://github.com/jonathansearch/RATISS-QPU-AMBIENT) | Projet de banc optique à centres NV : plans et simulations ; assemblage et validation physique à réaliser |
+| [**RATISS-QVM**](https://github.com/jonathansearch/RATISS-QVM) | Projet de simulation quantique et de comparaison avec des processeurs |
 | [**RATISS-PHOTON**](https://github.com/jonathansearch/RATISS-PHOTON) | Reconstruction multi-trajectoires photoniques et émergence thermique |
 | [**RATISS-ETALONS**](https://github.com/jonathansearch/RATISS-ETALONS) | Suite d'audit exécutable et étalons scientifiques reproductibles |
-| [**ratiss-bio**](https://github.com/jonathansearch/ratiss-bio) | Bio-topologie quantique et homologie persistante validée sur QPU réel |
+| [**ratiss-bio**](https://github.com/jonathansearch/ratiss-bio) | Recherche exploratoire en biologie et analyse topologique ; résultats et limites à examiner |
 | [**RATISS-ARCHIVES**](https://github.com/jonathansearch/RATISS-ARCHIVES) | Mémoire scellée du laboratoire avec manifestes SHA-256 quotidiens |
 
 ---
@@ -75,7 +77,7 @@ Travaux ouverts et reproductibles en calcul quantique, physique numérique et to
 
 <div align="center">
 
-**🧮 Calcul · 🛰️ QPU réel — toujours distingués. Reproductible en une commande.**
+**🧮 Calcul · 🛰️ QPU réel — distinguer les méthodes, les résultats et leurs limites.**
 
 *RATISS Labs · Yaoundé, Cameroun — « We measure, we name, we publish. »* 🔒
 
