@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jonathansearch/synchrotron-24/main/images/logo-ratiss-labs.png" width="200" alt="RATISS Labs"/>
+<img src="https://raw.githubusercontent.com/jonathansearch/synchrotron-24/main/images/logo-ratiss-labs.png" width="180" alt="RATISS Labs"/>
 
 # Jonathan Evina — RATISS Labs 🇨🇲
 
-**18 years old · Yaoundé, Cameroon · Founder & sole author of RATISS Labs**
+**Fondateur & Architecte Systèmes @ RATISS Labs · Yaoundé, Cameroun**
 
-*Open, sealed, reproducible science — built with a phone and AI agents.*
+*Développement Web, Python & IA · Recherche en IA Physique, Quantique Ambiant & Topologie Appliquée*
 
 [![GitHub](https://img.shields.io/badge/GitHub-jonathansearch-black)](https://github.com/jonathansearch)
 [![Site](https://img.shields.io/badge/Site-ratiss--labs-teal)](https://jonathansearch.github.io/ratiss-labs-site/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4092--5313-a6ce39)](https://orcid.org/0009-0000-4092-5313)
-[![Repository license](https://img.shields.io/badge/repositories-MIT-yellow)](https://github.com/jonathansearch/RATISS-PHOTON/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](https://github.com/jonathansearch/RATISS-PHOTON/blob/main/LICENSE)
 
 <img src="https://raw.githubusercontent.com/jonathansearch/RATISS-ETALONS/main/assets/banner.jpg" width="100%" alt="RATISS Labs"/>
 
@@ -19,89 +19,64 @@
 
 ---
 
-## 👋 Who I am
+## 👋 Profil
 
-Hi! I'm **Jonathan Evina**, 18 years old, from Yaoundé, Cameroon. I run **RATISS Labs**,
-an **independent, single-author** research laboratory: no university, no team, no
-funding — a phone, artificial intelligence agents under my command, and a method I do not
-negotiate. Everything the lab produces is **public, open source (MIT),
-cryptographically sealed and replayable in one command**.
+Je suis **Jonathan Evina** (18 ans, Yaoundé, Cameroun), développeur et fondateur de **RATISS Labs**, un laboratoire indépendant consacré à l'ingénierie logicielle, aux systèmes d'agents IA et à la recherche scientifique ouverte, reproductible et cryptographiquement scellée (MIT, SHA-256).
 
-Nothing I publish is peer-reviewed, and I claim no degree or institutional title —
-I say it everywhere, because honesty is part of the method.
+---
 
-## 🧭 The lab's governance (clear, non-negotiable)
+## 💻 Services Web & Python
 
-> **One human decides, AIs execute.**
+Applications web modernes, interfaces interactives, APIs et automatisation Python :
 
-- **The chief (me)**: the questions, the visions, the orders, the final verdicts.
-- **The AI agents** (Arena Agent, OpenHands…): the code, the computations, the verifications — under command.
-
-The AI never decides. The chief never claims to have run what he did not run.
-
-## ⚖️ The method (this is the signature)
-
-1. **Criteria written BEFORE the experiment** — never adjusted after the fact. A test that cannot fail is forbidden.
-2. **Mandatory controls** — every result has its control that must give zero.
-3. **Failures are published like successes** — refuted hypotheses, bugs, invalidated engines: everything is public.
-4. **SHA-256 seals** — every repository is sealed; any modification breaks the seal, on purpose.
-5. **Field tags never mixed** — 🧮 computation · 🛰️ real QPU: we always say **where** the number was measured.
-6. **Replayable in one command** — a stranger must be able to verify without asking permission.
-
-*"We measure, we name, we publish."* — *"Prove, not pretend."*
-
-## 🔥 The crazy week (September 20 → 28, 2026)
-
-Fourteen repositories in nine days. The highlights:
-
-| Repository | What it demonstrates |
+| Projet | Description |
 |---|---|
-| [**ratiss-focal**](https://github.com/jonathansearch/ratiss-focal) | Does coherence emerge from pure information? **94 pre-registered tests**, 13 unifications, **294 points measured on real IBM qubits** |
-| [**ratiss-continuums**](https://github.com/jonathansearch/ratiss-continuums) | The tissue simulator: Berry fringes with 2 entangled qubits (real, ibm_fez), decoherence law **1/τ ∝ √N** |
-| [**synchrotron-24**](https://github.com/jonathansearch/synchrotron-24) | A cosmology **measured, not postulated**: 5 keys/5, H·t = 1.00 emerging at the Big Bang, the "ghost" (gravity = topological memory) · **385 real QPU points** |
-| [**GCR**](https://github.com/jonathansearch/GCR) | The Great Ratiss Collider: **topological** sparks (holes b1 = 2–4) under shock, measured threshold, 0 clip |
-| [**ratiss-dose12**](https://github.com/jonathansearch/ratiss-dose12) | **12 testable $0 projects**: VQE 3/5 exact but 0/5 under noise, 12 dated and falsifiable predictions |
-| [**RATISS-QVM**](https://github.com/jonathansearch/RATISS-QVM) | A 300-qubit virtual quantum computer, **twins of the IBM backends validated out of sample**, T1/T2 derived from the bench (cQED) |
-| [**RATISS-NAVIER**](https://github.com/jonathansearch/RATISS-NAVIER) | 3D Navier-Stokes in SPH particles: enstrophy **Ω = 72,122**, 0 crash, perfect control |
-| [**RATISS-FUSION**](https://github.com/jonathansearch/RATISS-FUSION) | Measured ignition: compression ×2.4, **428 fusions**, peak gain Q **101** — with the real Bosch-Hale reactivity |
-| [**RATISS-NUCLEAIRE**](https://github.com/jonathansearch/RATISS-NUCLEAIRE) | From hot-spot to **toy supernova** (collapse → flash → explosion) + unified turbulence↔fusion engine |
-| [**RATISS-Omni**](https://github.com/jonathansearch/RATISS-Omni) | The ecosystem's driver: real closed loop, ×8 de-tariffing when coherence collapses, red-team **47/47** |
-| [**RATISS-ARCHIVES**](https://github.com/jonathansearch/RATISS-ARCHIVES) | The lab's sealed memory: daily SHA-256 MANIFEST, **86 IBM tasks repatriated bit-identical** |
-| [**DISCORD-RATISS**](https://github.com/jonathansearch/DISCORD-RATISS) | The herald agent: **22 channels announced in one run**, secrets never exposed, purge mode |
-| [**RATISS-ETALONS**](https://github.com/jonathansearch/RATISS-ETALONS) | The executable audit: 4 scientific standards, **14/16**, 3 instruments wrong on the first try, 7 declared corrections |
-| [**RATISS-PHOTON**](https://github.com/jonathansearch/RATISS-PHOTON) | The multi-path photon: **8,396,800 paths** reconstructed, Canton window reached (95.9–96.8%) — and quantum randomness **emerging from the thermal bath** (T = 0 K → determinism) |
+| [**ratiss-labs-site**](https://github.com/jonathansearch/ratiss-labs-site) | Site officiel multi-pages de RATISS Labs avec pipeline de build Python et CI/CD |
+| [**quantum-circuit-studio**](https://github.com/jonathansearch/quantum-circuit-studio) | Studio interactif de circuits quantiques en HTML/CSS/JavaScript |
+| [**RATISS-Framework**](https://github.com/jonathansearch/RATISS-Framework) | Framework modulaire Python pour la modélisation, les tests et la validation reproductible |
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/jonathansearch/RATISS-PHOTON/main/assets/vue3d.gif" width="70%" alt="RATISS-PHOTON 3D view"/>
-</div>
+---
 
-## 🧬 And after the crazy week
+## 🤖 Outils IA & Agents
 
-- [**ratiss-bio**](https://github.com/jonathansearch/ratiss-bio) — quantum bio-topology: the bat's superpowers (SIRT6 longevity, Prestin echolocation, CIRBP hibernation) measured by persistent homology, **validated on a real QPU**, repaired by directed mutagenesis — **3 codon-optimized DNAs ready to order** + institutional dossier. *In silico, owned.*
-- [**RATISS-QPU-AMBIENT**](https://github.com/jonathansearch/RATISS-QPU-AMBIENT) — a **room-temperature** quantum processor (diamond NV centers): simulator validated at **98.4%** against IBM Marrakesh, and the **public blueprints of a buildable NV bench (~3.5 M FCFA)** — the price of a car.
-- [**RATISS-DEEPDIVE**](https://github.com/jonathansearch/RATISS-DEEPDIVE) — 14 PDF deep dives (75 pages) telling the whole campaign.
+Architecture d'agents autonomes, vérification et orchestration multi-modèles :
 
-## 🎯 What I am looking for
+| Projet | Description |
+|---|---|
+| [**ratiss-aeon-agent**](https://github.com/jonathansearch/ratiss-aeon-agent) | Stack complète d'agent autonome (TypeScript / Python, Docker, déploiement cloud) |
+| [**RATISS-CORTEX**](https://github.com/jonathansearch/RATISS-CORTEX) | Bibliothèque Python et moteur d'API avec vérification et orchestration intelligente |
+| [**DISCORD-RATISS**](https://github.com/jonathansearch/DISCORD-RATISS) | Agent d'automatisation et de diffusion multi-canaux sécurisé |
 
-**Partners, mentors, funding** — an institution, a university, a laboratory,
-a sponsor — to climb the steps that require matter: ordering the DNAs, building the
-NV bench, validating at the lab. My goal: **to demonstrate that at 18, from Yaoundé, with a phone and
-an honest method, one can produce open, quantified and reproducible research** — and
-open the door behind me. The democratization of research is the project.
+---
 
-## 📮 Contact me
+## 🔬 Recherche RATISS Labs
 
-- **Email**: jonathan.ratisslabs@zohomail.com
-- **Discord**: RATISS Labs server (ask by DM/email)
-- **ORCID**: [0009-0000-4092-5313](https://orcid.org/0009-0000-4092-5313)
-- **Website**: [jonathansearch.github.io/ratiss-labs-site](https://jonathansearch.github.io/ratiss-labs-site/)
+Travaux ouverts et reproductibles en calcul quantique, physique numérique et topologie appliquée (*critères pré-enregistrés, contrôles obligatoires, sceaux SHA-256*) :
+
+| Projet | Domaine & Résultats clés |
+|---|---|
+| [**RATISS-QPU-AMBIENT**](https://github.com/jonathansearch/RATISS-QPU-AMBIENT) | Processeur quantique à température ambiante (centres NV du diamant), simulateur validé à 98,4 % vs IBM Marrakesh & plans publics |
+| [**RATISS-QVM**](https://github.com/jonathansearch/RATISS-QVM) | Ordinateur quantique virtuel à 300 qubits calibré hors échantillon sur backends IBM |
+| [**RATISS-PHOTON**](https://github.com/jonathansearch/RATISS-PHOTON) | Reconstruction multi-trajectoires photoniques et émergence thermique |
+| [**RATISS-ETALONS**](https://github.com/jonathansearch/RATISS-ETALONS) | Suite d'audit exécutable et étalons scientifiques reproductibles |
+| [**ratiss-bio**](https://github.com/jonathansearch/ratiss-bio) | Bio-topologie quantique et homologie persistante validée sur QPU réel |
+| [**RATISS-ARCHIVES**](https://github.com/jonathansearch/RATISS-ARCHIVES) | Mémoire scellée du laboratoire avec manifestes SHA-256 quotidiens |
+
+---
+
+## 📮 Contact & Liens
+
+- **Email** : jonathan.ratisslabs@zohomail.com
+- **Site Web** : [jonathansearch.github.io/ratiss-labs-site](https://jonathansearch.github.io/ratiss-labs-site/)
+- **ORCID** : [0009-0000-4092-5313](https://orcid.org/0009-0000-4092-5313)
+- **GitHub** : [github.com/jonathansearch](https://github.com/jonathansearch)
 
 ---
 
 <div align="center">
 
-**🧮 computation · 🛰️ QPU — never mixed. We always say where the number was measured.**
+**🧮 Calcul · 🛰️ QPU réel — toujours distingués. Reproductible en une commande.**
 
-*RATISS Labs · Yaoundé · Cameroon — "We measure, we name, we publish."* 🔒
+*RATISS Labs · Yaoundé, Cameroun — « We measure, we name, we publish. »* 🔒
 
 </div>
